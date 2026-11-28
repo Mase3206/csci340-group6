@@ -1,9 +1,10 @@
--- Run with psql after loading the schema and existing pawn types.
+-- Run with psql after loading group-06-schema.sql.
 -- Each run adds one new scenario. The table scripts share this transaction.
 
 \set ON_ERROR_STOP on
 
 BEGIN;
+\ir seed/pawn_types.sql
 \ir seed/factions.sql
 \ir seed/faction_alliances.sql
 \ir seed/faction_enemies.sql
