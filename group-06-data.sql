@@ -1,10 +1,12 @@
 -- Run with psql after loading group-06-schema.sql.
--- Each run adds one new scenario. The table scripts share this transaction.
+-- Each run adds one new scenario. Scenario table scripts share a transaction;
+-- pawn types are loaded separately so scenario failures cannot roll them back.
 
 \set ON_ERROR_STOP on
 
-BEGIN;
 \ir seed/pawn_types.sql
+
+BEGIN;
 \ir seed/factions.sql
 \ir seed/faction_alliances.sql
 \ir seed/faction_enemies.sql

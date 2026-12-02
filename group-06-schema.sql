@@ -2,7 +2,6 @@ BEGIN;
 
 -- Cells will be a view (defined later)
 
-
 CREATE TABLE IF NOT EXISTS pawn_types (
     type_id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     class_name varchar(20) NOT NULL,
@@ -13,7 +12,6 @@ CREATE TABLE IF NOT EXISTS pawn_types (
     base_damage int,
     armor int
 );
-
 
 CREATE TABLE IF NOT EXISTS factions (
     faction_id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
