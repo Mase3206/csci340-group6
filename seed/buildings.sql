@@ -12,6 +12,33 @@ VALUES
 
 END $$;
 
+-- already ran, don't run again.
+BEGIN;
+
+UPDATE project_g06.buildings
+SET attributes = '{"rarity": 15, "material": "brick", "quantity": 1, "description": "a thing in a game"}',
+    owned_by   = 5
+WHERE building_id = 2;
+
+UPDATE project_g06.buildings
+SET attributes = '{"rarity": 15, "material": "brick", "quantity": 1, "description": "a thing in a game"}'
+WHERE building_id = 5;
+
+UPDATE project_g06.buildings
+SET attributes = '{"rarity": 15, "material": "brick", "quantity": 1, "description": "a thing in a game"}'
+WHERE building_id = 1;
+
+UPDATE project_g06.buildings
+SET attributes = '{"rarity": 15, "material": "brick", "quantity": 1, "description": "a thing in a game"}',
+    owned_by   = 5
+WHERE building_id = 4;
+
+UPDATE project_g06.buildings
+SET attributes = '{"rarity": 15, "material": "brick", "quantity": 1, "description": "a thing in a game"}'
+WHERE building_id = 3;
+
+COMMIT;
+
 -- CREATE TABLE IF NOT EXISTS buildings (
 --     building_id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
 
