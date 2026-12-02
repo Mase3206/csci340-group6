@@ -4,11 +4,11 @@ DECLARE
 BEGIN
 INSERT INTO buildings(name, health, damage, type, attributes, owned_by)
 VALUES 
-('wall', 100, 0, 'structure', resource_blob),
-('door', 25, 0, 'structure', resource_blob),
-('stove', 90, 15, 'utility', resource_blob),
-('bed', 50, 0, 'utility', resource_blob),
-('window', 15, 10, 'structure', resource_blob);
+('wall', 100, 0, 'structure', resource_blob, 1),
+('door', 25, 0, 'structure', resource_blob, 2),
+('stove', 90, 15, 'utility', resource_blob, 1),
+('bed', 50, 0, 'utility', resource_blob, 2),
+('window', 15, 10, 'structure', resource_blob, 1);
 
 END $$;
 
