@@ -1,4 +1,3 @@
-BEGIN;
 /*
 CREATE TABLE IF NOT EXISTS faction_alliances (
     left_ally bigint
@@ -24,13 +23,26 @@ CREATE TABLE IF NOT EXISTS faction_enemies (
 */
 INSERT INTO faction_alliances (left_ally, right_ally)
 VALUES
-    ()
+    (1, 5),
+    (1, 6),
+    (11, 10),
+    (11, 12),
+    (9, 11);
 
 INSERT INTO faction_enemies (left_enemy, right_enemy)
 VALUES
-    ()
+    (3, 4),
+    (1, 9),
+    (1, 10),
+    (1, 11),
+    (1, 12),
+    (4, 5),
+    (4, 6),
+    (3, 5),
+    (3, 6);
 
 
-RETURNING ;
+
+COMMIT;
 
 COMMIT;
