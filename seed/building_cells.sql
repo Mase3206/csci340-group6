@@ -1,8 +1,12 @@
-BEGIN
-    INSERT INTO building_cells(location_cell_x, location_cell_y, building_id)
-    VALUES
-    
-
+BEGIN;
+INSERT INTO building_cells(location_tile_id, location_cell_x, location_cell_y, building_id)
+VALUES
+(1, 25, 25, 1),
+(2, 0, 12, 2),
+(1, 5, 10, 3),
+(2, 10, 10, 4),
+(1,25, 12, 5);
+ROLLBACK;
 
 
 
